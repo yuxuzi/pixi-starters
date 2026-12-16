@@ -1,0 +1,7 @@
+contract = 1
+id = "pixi-starters"
+name = "Python starters for pixi and uv"
+description = "A Typer command-line app or a typed library whose pyproject.toml works with both pixi (conda-forge) and uv, with matching tasks and CI for each."
+version = "1.0.0"
+categories = ["cli", "library"]
+keywords = ["pixi", "conda", "conda-forge", "uv", "starter", "cli", "library", "typer", "typed"]

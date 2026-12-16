@@ -1,0 +1,2 @@
+# pixi lock file: generated, keep it out of diffs and merges
+pixi.lock merge=binary linguist-language=YAML linguist-generated=true -diff
